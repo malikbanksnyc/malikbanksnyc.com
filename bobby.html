@@ -1,0 +1,460 @@
+<!--
+  bobby.html
+  malikbanksnyc.com
+
+  Created by Shabaka Malik Banks on 12/13/26.
+  Copyright © 2026 Bleek Vision LLC. All rights reserved.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go, Bobby, Go! Picture Books by Shabaka Malik Banks</title>
+    <meta name="description" content="Go, Bobby, Go! is a rhyming picture-book series for ages 4 to 8 about a curious boy, his dad, and learning to say Go. Four books: Go, Bobby, Go!, Mind Your Manners, Into the Wild and Hello, Japan!">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://malikbanksnyc.com/bobby">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Go, Bobby, Go! Picture Books">
+    <meta property="og:description" content="Every parent's first instinct is &ldquo;No.&rdquo; This series is about learning to say &ldquo;Go.&rdquo; Four picture books for ages 4 to 8.">
+    <meta property="og:url" content="https://malikbanksnyc.com/bobby">
+    <meta property="og:image" content="https://malikbanksnyc.com/images/books/go-bobby-go-series-og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@malikbanksnyc">
+    <meta name="twitter:title" content="Go, Bobby, Go! Picture Books">
+    <meta name="twitter:description" content="Four picture books for ages 4 to 8 about a curious boy, his dad, and learning to say Go.">
+    <meta name="twitter:image" content="https://malikbanksnyc.com/images/books/go-bobby-go-series-og.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BookSeries",
+      "name": "Go, Bobby, Go!",
+      "url": "https://malikbanksnyc.com/bobby",
+      "author": { "@type": "Person", "name": "Shabaka Malik Banks", "url": "https://malikbanksnyc.com" },
+      "typicalAgeRange": "4-8",
+      "hasPart": [
+        { "@type": "Book", "position": 1, "name": "Go, Bobby, Go!", "author": { "@type": "Person", "name": "Shabaka Malik Banks" }, "image": "https://malikbanksnyc.com/images/books/go-bobby-go-1.jpg", "url": "https://www.amazon.com/dp/B0HC6DWCMS" },
+        { "@type": "Book", "position": 2, "name": "Go, Bobby, Go!: Mind Your Manners", "author": { "@type": "Person", "name": "Shabaka Malik Banks" }, "image": "https://malikbanksnyc.com/images/books/go-bobby-go-2.jpg", "url": "https://www.amazon.com/dp/B0HG9HMV7L" },
+        { "@type": "Book", "position": 3, "name": "Go, Bobby, Go!: Into the Wild", "author": { "@type": "Person", "name": "Shabaka Malik Banks" }, "image": "https://malikbanksnyc.com/images/books/go-bobby-go-3.jpg", "url": "https://www.amazon.com/dp/B0HGGDJN11" },
+        { "@type": "Book", "position": 4, "name": "Go, Bobby, Go!: Hello, Japan!", "author": { "@type": "Person", "name": "Shabaka Malik Banks" }, "image": "https://malikbanksnyc.com/images/books/go-bobby-go-4.jpg", "url": "https://www.amazon.com/dp/B0HH8D18JM" }
+      ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --accent: oklch(0.52 0.19 145);
+            --ink: #17171a;
+            --text-1: #4a4a46;
+            --text-2: #6b6b66;
+            --text-3: #767671;
+            --line: #e4e4e0;
+            --line-2: #d8d8d4;
+            --bg: #ffffff;
+            --paper: #f7f7f5;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        img { display: block; max-width: 100%; height: auto; }
+
+        body {
+            font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+            color: var(--ink);
+            background: var(--bg);
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.5;
+        }
+        a { color: var(--ink); text-decoration: none; }
+
+        a:focus-visible, button:focus-visible {
+            outline: 2px solid var(--ink);
+            outline-offset: 3px;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { transition: none !important; }
+        }
+
+        .wrap {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        /* Nav */
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 28px 0;
+        }
+        .nav-logo { font-size: 13px; letter-spacing: 0.04em; font-weight: 500; }
+        .nav-logo .u { color: var(--accent); }
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            font-size: 12px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+        .nav-links a { color: var(--text-2); transition: color 0.15s; }
+        .nav-links a:hover { color: var(--ink); }
+
+        /* Hero */
+        .hero {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+            gap: 56px;
+            align-items: center;
+            padding: 72px 0 112px;
+        }
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+        .hero h1 {
+            font-size: clamp(36px, 7vw, 58px);
+            line-height: 1.04;
+            font-weight: 700;
+            letter-spacing: -0.035em;
+            margin: 20px 0 24px;
+        }
+        .lede {
+            font-size: 18px;
+            line-height: 1.65;
+            color: var(--text-1);
+            max-width: 46ch;
+            text-wrap: pretty;
+        }
+        .ctas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+            padding-top: 32px;
+        }
+        .btn-solid {
+            display: inline-block;
+            background: var(--ink);
+            color: #fff;
+            padding: 14px 22px;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            transition: background 0.15s;
+        }
+        .btn-solid:hover { background: #000; }
+        .btn-link {
+            font-size: 12px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-2);
+            border-bottom: 1px solid var(--line-2);
+            padding-bottom: 3px;
+            transition: color 0.15s;
+        }
+        .btn-link:hover { color: var(--ink); }
+        .fine {
+            font-size: 12px;
+            color: var(--text-3);
+            padding-top: 16px;
+        }
+        .hero-cover {
+            border: 1px solid var(--line);
+            box-shadow: 0 18px 40px rgba(20, 20, 24, 0.12);
+            transform: rotate(1.5deg);
+        }
+
+        /* Sections */
+        .section { padding-bottom: 112px; }
+        .section-title {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--text-2);
+            font-weight: 500;
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        /* Books */
+        .books {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px 24px;
+            padding-top: 32px;
+            list-style: none;
+        }
+        .book { display: flex; flex-direction: column; gap: 12px; }
+        .book-cover-link { display: block; position: relative; }
+        .book-cover-link img {
+            border: 1px solid var(--line);
+            transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+        }
+        .book-cover-link:hover img {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 24px rgba(20, 20, 24, 0.1);
+        }
+        .tag {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: var(--accent);
+            color: #fff;
+            font-size: 10px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 4px 8px;
+        }
+        .book-num {
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--text-3);
+        }
+        .book h3 { font-size: 17px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3; }
+        .book p { font-size: 13px; color: var(--text-2); line-height: 1.6; flex: 1; }
+        .book-links { display: flex; gap: 16px; align-items: baseline; padding-top: 4px; }
+        .book-links a:first-child {
+            font-size: 11px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent);
+            font-weight: 500;
+        }
+        .book-links a:first-child:hover { color: var(--ink); }
+        .book-links a + a {
+            font-size: 11px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-3);
+        }
+        .book-links a + a:hover { color: var(--ink); }
+
+        /* Every book */
+        .every {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            padding-top: 32px;
+        }
+        .every-body p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--text-1);
+            max-width: 52ch;
+            text-wrap: pretty;
+        }
+        .every-body p + p { margin-top: 16px; }
+        .call { font-weight: 700; color: var(--ink); }
+        .traits { list-style: none; border-top: 1px solid var(--line); }
+        .traits li {
+            font-size: 14px;
+            color: var(--text-1);
+            padding: 14px 0;
+            border-bottom: 1px solid var(--line);
+        }
+        .traits strong { color: var(--ink); font-weight: 500; }
+
+        /* App row (matches the home page's app list) */
+        .app-row {
+            display: grid;
+            grid-template-columns: 1fr 1.05fr 100px;
+            gap: 28px;
+            align-items: baseline;
+            padding: 24px 0;
+            border-bottom: 1px solid var(--line);
+        }
+        .app-name { font-size: 26px; font-weight: 500; letter-spacing: -0.02em; }
+        .app-desc { font-size: 14px; color: var(--text-2); line-height: 1.55; }
+        .app-cta {
+            font-size: 11px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent);
+            text-align: right;
+        }
+        .app-row:hover .app-cta { color: var(--ink); }
+
+        /* Footer */
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 0 48px;
+            border-top: 1px solid var(--line);
+            font-size: 12px;
+            color: var(--text-3);
+        }
+        .footer-links { display: flex; gap: 22px; }
+        .footer-links a { color: var(--text-3); transition: color 0.15s; }
+        .footer-links a:hover { color: var(--ink); }
+
+        @media (max-width: 900px) {
+            .wrap { padding: 0 24px; }
+            .hero { grid-template-columns: minmax(0, 1fr); gap: 40px; padding: 40px 0 72px; }
+            .hero-cover { width: min(100%, 420px); transform: none; }
+            .books { grid-template-columns: repeat(2, 1fr); }
+            .every { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+            .app-row { grid-template-columns: 1fr auto; gap: 8px 16px; }
+            .app-row .app-desc { grid-column: 1 / -1; }
+            .section { padding-bottom: 72px; }
+        }
+        @media (max-width: 520px) {
+            .nav-links { gap: 14px; font-size: 11px; letter-spacing: 0.08em; }
+            .books { gap: 28px 16px; }
+            .book h3 { font-size: 15px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+
+        <nav class="nav" aria-label="Site">
+            <a href="/" class="nav-logo">malikbanksnyc<span class="u">_</span></a>
+            <div class="nav-links">
+                <a href="#books">Books</a>
+                <a href="#app">App</a>
+                <a href="/">Home</a>
+            </div>
+        </nav>
+
+        <main>
+            <section class="hero" aria-labelledby="title">
+                <div>
+                    <p class="eyebrow">Picture books &middot; Ages 4&ndash;8</p>
+                    <h1 id="title">Go, Bobby, Go!</h1>
+                    <p class="lede">Every parent&rsquo;s first instinct is &ldquo;No.&rdquo; This series is about learning to say &ldquo;Go.&rdquo; Four rhyming read-alouds about a curious little boy, his dad, and the better way they find together.</p>
+                    <div class="ctas">
+                        <a class="btn-solid" data-asin="B0HC6DWCMS" href="https://www.amazon.com/dp/B0HC6DWCMS?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Start with book 1 &middot; Paperback</a>
+                        <a class="btn-link" href="#books">See all four</a>
+                    </div>
+                    <p class="fine">Paperback and Kindle on Amazon. Written by Shabaka Malik Banks.</p>
+                </div>
+                <img class="hero-cover" src="images/books/go-bobby-go-1.jpg" width="800" height="800" alt="Cover of Go, Bobby, Go!: Bobby in a striped shirt and red sneakers runs across a park while his dad jogs behind him.">
+            </section>
+
+            <section class="section" id="books" aria-labelledby="books-title">
+                <h2 class="section-title" id="books-title">The series</h2>
+                <ol class="books">
+                    <li class="book">
+                        <a class="book-cover-link" data-asin="B0HC6DWCMS" href="https://www.amazon.com/dp/B0HC6DWCMS?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener" aria-label="Go, Bobby, Go! paperback on Amazon">
+                            <img src="images/books/go-bobby-go-1.jpg" width="800" height="800" alt="" loading="lazy">
+                            <span class="tag">Start here</span>
+                        </a>
+                        <span class="book-num">Book 1</span>
+                        <h3>Go, Bobby, Go!</h3>
+                        <p>A boy who climbs too high and rides too fast, and a father learning that protecting his son and shrinking him are not the same thing.</p>
+                        <div class="book-links">
+                            <a data-asin="B0HC6DWCMS" href="https://www.amazon.com/dp/B0HC6DWCMS?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Paperback</a>
+                            <a data-asin="B0HG8PW7JY" href="https://www.amazon.com/dp/B0HG8PW7JY?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Kindle</a>
+                        </div>
+                    </li>
+                    <li class="book">
+                        <a class="book-cover-link" data-asin="B0HG9HMV7L" href="https://www.amazon.com/dp/B0HG9HMV7L?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener" aria-label="Mind Your Manners paperback on Amazon">
+                            <img src="images/books/go-bobby-go-2.jpg" width="800" height="800" alt="" loading="lazy">
+                        </a>
+                        <span class="book-num">Book 2</span>
+                        <h3>Mind Your Manners</h3>
+                        <p>A big family dinner, a boy with no volume control, and a dad who shows him what a gentleman looks like instead of telling him.</p>
+                        <div class="book-links">
+                            <a data-asin="B0HG9HMV7L" href="https://www.amazon.com/dp/B0HG9HMV7L?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Paperback</a>
+                            <a data-asin="B0H8NS5NX8" href="https://www.amazon.com/dp/B0H8NS5NX8?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Kindle</a>
+                        </div>
+                    </li>
+                    <li class="book">
+                        <a class="book-cover-link" data-asin="B0HGGDJN11" href="https://www.amazon.com/dp/B0HGGDJN11?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener" aria-label="Into the Wild paperback on Amazon">
+                            <img src="images/books/go-bobby-go-3.jpg" width="800" height="800" alt="" loading="lazy">
+                        </a>
+                        <span class="book-num">Book 3</span>
+                        <h3>Into the Wild</h3>
+                        <p>A trail, a journal, and five reasons why. Because &ldquo;no&rdquo; ends a conversation, and &ldquo;no, and here&rsquo;s why&rdquo; starts one.</p>
+                        <div class="book-links">
+                            <a data-asin="B0HGGDJN11" href="https://www.amazon.com/dp/B0HGGDJN11?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Paperback</a>
+                            <a data-asin="B0GY57DZBM" href="https://www.amazon.com/dp/B0GY57DZBM?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Kindle</a>
+                        </div>
+                    </li>
+                    <li class="book">
+                        <a class="book-cover-link" data-asin="B0HH8D18JM" href="https://www.amazon.com/dp/B0HH8D18JM?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener" aria-label="Hello, Japan! paperback on Amazon">
+                            <img src="images/books/go-bobby-go-4.jpg" width="800" height="800" alt="" loading="lazy">
+                        </a>
+                        <span class="book-num">Book 4</span>
+                        <h3>Hello, Japan!</h3>
+                        <p>Everything Dad loved as a kid said Made in Japan on the back, and he never got to go. So he takes his son, and finds out that being a good guest is something a seven-year-old can learn.</p>
+                        <div class="book-links">
+                            <a data-asin="B0HH8D18JM" href="https://www.amazon.com/dp/B0HH8D18JM?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Paperback</a>
+                            <a data-asin="B0HH7XMY8R" href="https://www.amazon.com/dp/B0HH7XMY8R?maas=maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs&amp;ref_=aa_maas&amp;tag=maas" target="_blank" rel="noopener">Kindle</a>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="section" aria-labelledby="every-title">
+                <h2 class="section-title" id="every-title">How every book goes</h2>
+                <div class="every">
+                    <div class="every-body">
+                        <p>Bobby does something wonderfully, impulsively Bobby. His father&rsquo;s mouth opens before his brain catches up: <span class="call">&ldquo;No, Bobby, No!&rdquo;</span></p>
+                        <p>Then Dad stops. He gets down to his son&rsquo;s level and shows him a better way, by doing it himself where Bobby can see. And the words come out different: <span class="call">&ldquo;Go, Bobby, Go!&rdquo;</span></p>
+                        <p>Written by Shabaka Malik Banks for his own son, and for every parent who has watched their child take a running start at something and had about half a second to decide whether to grab them or cheer.</p>
+                    </div>
+                    <ul class="traits">
+                        <li><strong>Rhyming read-aloud</strong> with a call-and-response kids shout along with by the second page</li>
+                        <li><strong>A Black father and son</strong> at the center, with family close by</li>
+                        <li><strong>One real lesson per story</strong>, taught by example, not by lecture</li>
+                        <li><strong>Big square format</strong> with warm, full-color art made for laps and story time</li>
+                        <li><strong>Red high-tops</strong>, Bobby&rsquo;s signature, in every book</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section" id="app" aria-labelledby="app-title">
+                <h2 class="section-title" id="app-title">For the ride</h2>
+                <a class="app-row" href="https://apps.apple.com/us/app/go-bobby-go-road-trip/id6810872232" target="_blank" rel="noopener">
+                    <span class="app-name">Go, Bobby, Go! Road Trip</span>
+                    <span class="app-desc">A back-seat game for iPhone and iPad where Bobby runs beside the car at your real speed. No ads, no in-app purchases. From Bleek Vision.</span>
+                    <span class="app-cta">App Store</span>
+                </a>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <span>&copy; 2026 Shabaka Malik Banks</span>
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="https://www.youtube.com/@malikbanksnyc" target="_blank" rel="noopener">YouTube</a>
+                <a href="/privacy.html">Privacy</a>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+    // Amazon Attribution: one static tag per source. The default (web) is in the
+    // HTML; ?from=app or ?from=social swaps it. Nothing about the visitor is read.
+    (function () {
+        var tags = {
+            web: 'maas_adg_B92A7C98FFBAA4B61FF1D75CC9F133A8_afap_abs',
+            app: 'maas_adg_EA6C5153BE167DF3E0CDB3B68BE9BD57_afap_abs',
+            social: 'maas_adg_6AC25B4305FD53454837A5E33A874812_afap_abs'
+        };
+        var from = new URLSearchParams(location.search).get('from');
+        var tag = tags[from];
+        if (!tag || from === 'web') return;
+        document.querySelectorAll('a[data-asin]').forEach(function (a) {
+            a.href = 'https://www.amazon.com/dp/' + a.dataset.asin +
+                '?maas=' + tag + '&ref_=aa_maas&tag=maas';
+        });
+    })();
+    </script>
+</body>
+</html>
