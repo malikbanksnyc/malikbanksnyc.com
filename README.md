@@ -94,6 +94,6 @@ The website now features:
 ## 📧 Contact
 
 - Email: malikbanksnyc@gmail.com
-- GitHub: [@zerobleek](https://github.com/zerobleek)
+- GitHub: [@malikbanksnyc](https://github.com/malikbanksnyc)
 - YouTube: [@zerobleek](https://www.youtube.com/@zerobleek)
 - Twitter: [@zerobleek](https://twitter.com/zerobleek)
